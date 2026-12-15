@@ -18,6 +18,14 @@ const nextConfig = {
     return {
       beforeFiles: [
         {
+          source: '/dollar',
+          destination: `${businessProgramOrigin}/_main/dollar`,
+        },
+        {
+          source: '/dollar/:path*',
+          destination: `${businessProgramOrigin}/_main/dollar/:path*`,
+        },
+        {
           source: '/interest',
           destination: `${businessProgramOrigin}/_main/interest`,
         },

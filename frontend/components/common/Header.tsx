@@ -69,6 +69,7 @@ const Header: React.FC<HeaderProps> = ({
     { name: 'Program', href: '/student-business-program' },
     { name: 'Games', href: '/games' },
     { name: 'Partners', href: '/partners' },
+    { name: 'The $1 Challenge', href: '/dollar' },
   ];
 
   const aboutNavigation = [
@@ -125,6 +126,7 @@ const Header: React.FC<HeaderProps> = ({
               <Link
                 key={item.name}
                 href={item.href}
+                prefetch={item.href === '/dollar' ? false : undefined}
                 className={`site-nav-link ${isActiveLink(item.href) ? 'active' : ''}`}
               >
                 {item.name}
@@ -248,6 +250,7 @@ const Header: React.FC<HeaderProps> = ({
                 <Link
                   key={item.name}
                   href={item.href}
+                  prefetch={item.href === '/dollar' ? false : undefined}
                   className={`site-nav-link ${isActiveLink(item.href) ? 'active' : ''}`}
                 >
                   {item.name}<span aria-hidden="true">→</span>
