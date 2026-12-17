@@ -10,6 +10,8 @@ export interface CreatorLaunchPerson {
   group: 'team' | 'board';
 }
 
+export const founderPhoto = '/assets/qwentin-profile.jpg';
+
 export const teamMembers: CreatorLaunchPerson[] = [
   {
     slug: 'qwentin-blassingame',
@@ -17,7 +19,7 @@ export const teamMembers: CreatorLaunchPerson[] = [
     role: 'Founder & Executive Director',
     group: 'team',
     email: 'qwentin@youthcreatorlaunch.org',
-    image: '/assets/qwentin-pfp.png',
+    image: founderPhoto,
     shortDescription:
       'Founder of CreatorLaunch, focused on youth entrepreneurship, technology, nonprofit growth, and building real launch opportunities for young creators.',
     extendedDescription:

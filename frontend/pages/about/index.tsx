@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Layout from '@/components/common/Layout';
+import { founderPhoto } from '@/data/teamMembers';
 
 const CONTACT_EMAIL = 'qwentin@youthcreatorlaunch.org';
 const programHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
@@ -51,7 +52,7 @@ const AboutPage = () => {
         <section className="editorial-section section-tint">
           <div className="container mx-auto px-4">
             <div className="founder-layout">
-              <img src="/assets/qwentin-pfp.png" alt="Qwentin Blassingame" />
+              <img src={founderPhoto} alt="Qwentin Blassingame" />
               <div className="section-heading">
                 <p className="eyebrow">Founder</p>
                 <h2>Qwentin Blassingame</h2>
